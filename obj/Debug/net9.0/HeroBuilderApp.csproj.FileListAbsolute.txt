@@ -1,0 +1,14 @@
+C:\Users\udees\HeroBuilderApp\obj\Debug\net9.0\HeroBuilderApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\udees\HeroBuilderApp\obj\Debug\net9.0\HeroBuilderApp.AssemblyInfoInputs.cache
+C:\Users\udees\HeroBuilderApp\obj\Debug\net9.0\HeroBuilderApp.AssemblyInfo.cs
+C:\Users\udees\HeroBuilderApp\obj\Debug\net9.0\HeroBuilderApp.csproj.CoreCompileInputs.cache
+C:\Users\udees\HeroBuilderApp\bin\Debug\net9.0\HeroBuilderApp.exe
+C:\Users\udees\HeroBuilderApp\bin\Debug\net9.0\HeroBuilderApp.deps.json
+C:\Users\udees\HeroBuilderApp\bin\Debug\net9.0\HeroBuilderApp.runtimeconfig.json
+C:\Users\udees\HeroBuilderApp\bin\Debug\net9.0\HeroBuilderApp.dll
+C:\Users\udees\HeroBuilderApp\bin\Debug\net9.0\HeroBuilderApp.pdb
+C:\Users\udees\HeroBuilderApp\obj\Debug\net9.0\HeroBuilderApp.dll
+C:\Users\udees\HeroBuilderApp\obj\Debug\net9.0\refint\HeroBuilderApp.dll
+C:\Users\udees\HeroBuilderApp\obj\Debug\net9.0\HeroBuilderApp.pdb
+C:\Users\udees\HeroBuilderApp\obj\Debug\net9.0\HeroBuilderApp.genruntimeconfig.cache
+C:\Users\udees\HeroBuilderApp\obj\Debug\net9.0\ref\HeroBuilderApp.dll
